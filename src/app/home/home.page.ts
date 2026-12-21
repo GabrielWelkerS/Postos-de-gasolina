@@ -39,6 +39,7 @@ export class HomePage {
   // Propriedades da localização
   latitude: number | null = null;
   longitude: number | null = null;
+  
   endereco: string = '';
 
   // Obter a localização atual do usuário

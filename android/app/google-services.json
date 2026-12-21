@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "854742939088",
+    "project_id": "fuelgo-cb405",
+    "storage_bucket": "fuelgo-cb405.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:854742939088:android:39278f158489433285b5d5",
+        "android_client_info": {
+          "package_name": "com.gabriel.postosgasolina"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAJsYbE8A2CxhtyM_RcCn20vlJRlviimfA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,8 +1,8 @@
 import type { CapacitorConfig } from '@capacitor/cli';
 
 const config: CapacitorConfig = {
-  appId: 'io.ionic.starter',
-  appName: 'arquitetura-mobile',
+  appId: 'com.gabriel.postosgasolina',
+  appName: 'Postos de Gasolina',
   webDir: 'www'
 };
 
