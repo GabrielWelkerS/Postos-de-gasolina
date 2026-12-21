@@ -1,0 +1,118 @@
+{
+  "hash": "6e61935b",
+  "configHash": "86ab0020",
+  "lockfileHash": "c06a306b",
+  "browserHash": "3b8c5b6b",
+  "optimized": {
+    "@angular/common/http": {
+      "src": "../../../../../../../node_modules/@angular/common/fesm2022/http.mjs",
+      "file": "@angular_common_http.js",
+      "fileHash": "395f2337",
+      "needsInterop": false
+    },
+    "@angular/core": {
+      "src": "../../../../../../../node_modules/@angular/core/fesm2022/core.mjs",
+      "file": "@angular_core.js",
+      "fileHash": "a8ea5491",
+      "needsInterop": false
+    },
+    "@angular/platform-browser": {
+      "src": "../../../../../../../node_modules/@angular/platform-browser/fesm2022/platform-browser.mjs",
+      "file": "@angular_platform-browser.js",
+      "fileHash": "61b813e8",
+      "needsInterop": false
+    },
+    "@angular/router": {
+      "src": "../../../../../../../node_modules/@angular/router/fesm2022/router.mjs",
+      "file": "@angular_router.js",
+      "fileHash": "0476e143",
+      "needsInterop": false
+    },
+    "@capacitor/geolocation": {
+      "src": "../../../../../../../node_modules/@capacitor/geolocation/dist/esm/index.js",
+      "file": "@capacitor_geolocation.js",
+      "fileHash": "a8852396",
+      "needsInterop": false
+    },
+    "@ionic/angular": {
+      "src": "../../../../../../../node_modules/@ionic/angular/dist/standalone/index.js",
+      "file": "@ionic_angular.js",
+      "fileHash": "a235f4ab",
+      "needsInterop": false
+    }
+  },
+  "chunks": {
+    "core-BJRoUW_K": {
+      "file": "core-BJRoUW_K.js",
+      "isDynamicEntry": false
+    },
+    "dist-DDUhNgTv": {
+      "file": "dist-DDUhNgTv.js",
+      "isDynamicEntry": false
+    },
+    "http-BEGQUoK8": {
+      "file": "http-BEGQUoK8.js",
+      "isDynamicEntry": false
+    },
+    "p-B00A59pk-NMenHUWR": {
+      "file": "p-B00A59pk-NMenHUWR.js",
+      "isDynamicEntry": false
+    },
+    "p-BMPN55of-B4r78Cog": {
+      "file": "p-BMPN55of-B4r78Cog.js",
+      "isDynamicEntry": false
+    },
+    "p-BnUNNOyH-Deqk_jK0": {
+      "file": "p-BnUNNOyH-Deqk_jK0.js",
+      "isDynamicEntry": true
+    },
+    "p-CAfEgd3V-BHV0qAoq": {
+      "file": "p-CAfEgd3V-BHV0qAoq.js",
+      "isDynamicEntry": false
+    },
+    "p-CfLk71JL-BkTPPkb9": {
+      "file": "p-CfLk71JL-BkTPPkb9.js",
+      "isDynamicEntry": true
+    },
+    "p-D0YpjgON-CQ6tjdDc": {
+      "file": "p-D0YpjgON-CQ6tjdDc.js",
+      "isDynamicEntry": false
+    },
+    "p-D5PHz5l0-wAy0ctsp": {
+      "file": "p-D5PHz5l0-wAy0ctsp.js",
+      "isDynamicEntry": false
+    },
+    "p-DgfX_kGQ-BK0iutFq": {
+      "file": "p-DgfX_kGQ-BK0iutFq.js",
+      "isDynamicEntry": true
+    },
+    "p-DiBxeQ_C-BuogBZnr": {
+      "file": "p-DiBxeQ_C-BuogBZnr.js",
+      "isDynamicEntry": true
+    },
+    "p-ZjP4CjeZ-B7n67IAv": {
+      "file": "p-ZjP4CjeZ-B7n67IAv.js",
+      "isDynamicEntry": false
+    },
+    "p-y45cRdhK-DCYgC2tL": {
+      "file": "p-y45cRdhK-DCYgC2tL.js",
+      "isDynamicEntry": false
+    },
+    "platform-browser-C5UQIUjw": {
+      "file": "platform-browser-C5UQIUjw.js",
+      "isDynamicEntry": false
+    },
+    "router-CT3djgm9": {
+      "file": "router-CT3djgm9.js",
+      "isDynamicEntry": false
+    },
+    "standalone-DVqLHflE": {
+      "file": "standalone-DVqLHflE.js",
+      "isDynamicEntry": false
+    },
+    "web-DXOaacXx": {
+      "file": "web-DXOaacXx.js",
+      "isDynamicEntry": true
+    }
+  }
+}
